@@ -4,16 +4,16 @@
   "title": "Shizen Labs",
   "description": "Ready-made tools for AI agents: safe page reads, clean text, link and email checks, PDF parsing.",
   "repository": { "url": "https://github.com/jiana1312/shizen_labs", "source": "github" },
-  "websiteUrl": "https://shizen-pi.vercel.app",
-  "version": "0.1.0",
+  "websiteUrl": "https://shizen.co.in",
+  "version": "0.1.1",
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://shizen-pi.vercel.app/mcp",
+      "url": "https://shizen.co.in/mcp",
       "headers": [
         {
           "name": "Authorization",
-          "description": "Bearer followed by your Shizen API key (shz_...) from https://shizen-pi.vercel.app/app/account",
+          "description": "Bearer followed by your Shizen API key (shz_...) from https://shizen.co.in/app/account",
           "isRequired": false,
           "isSecret": true
         }

@@ -6,12 +6,12 @@ check links and email addresses, parse documents and profile companies.
 Everything runs on one hosted server, so there is nothing to run locally:
 
 ```
-https://shizen-pi.vercel.app/mcp
+https://shizen.co.in/mcp
 ```
 
 ## 1. Get a key (optional)
 
-Sign in at [shizen-pi.vercel.app/app/account](https://shizen-pi.vercel.app/app/account) and press **Create key**.
+Sign in at [shizen.co.in/app/account](https://shizen.co.in/app/account) and press **Create key**.
 The Free plan gives you 2,500 credits a month with no card. Without a key you can still try the demo tools
 (a small hourly allowance).
 
@@ -30,7 +30,7 @@ To change it later, run `/plugin configure shizen@shizen-labs`.
 ### Claude Code (without the plugin)
 
 ```bash
-claude mcp add --transport http shizen https://shizen-pi.vercel.app/mcp \
+claude mcp add --transport http shizen https://shizen.co.in/mcp \
   --header "Authorization: Bearer YOUR_SHIZEN_KEY"
 ```
 
@@ -42,7 +42,7 @@ Add this to `~/.cursor/mcp.json` (or `.cursor/mcp.json` in a project):
 {
   "mcpServers": {
     "shizen": {
-      "url": "https://shizen-pi.vercel.app/mcp",
+      "url": "https://shizen.co.in/mcp",
       "headers": { "Authorization": "Bearer YOUR_SHIZEN_KEY" }
     }
   }
@@ -61,7 +61,7 @@ Add this to `.vscode/mcp.json`. VS Code asks for the key the first time and stor
   "servers": {
     "shizen": {
       "type": "http",
-      "url": "https://shizen-pi.vercel.app/mcp",
+      "url": "https://shizen.co.in/mcp",
       "headers": { "Authorization": "Bearer ${input:shizen-key}" }
     }
   }
@@ -76,7 +76,7 @@ Add this to `~/.codeium/windsurf/mcp_config.json`:
 {
   "mcpServers": {
     "shizen": {
-      "serverUrl": "https://shizen-pi.vercel.app/mcp",
+      "serverUrl": "https://shizen.co.in/mcp",
       "headers": { "Authorization": "Bearer YOUR_SHIZEN_KEY" }
     }
   }
@@ -110,7 +110,7 @@ Each result ends with a line such as `used 5 credits · 2,495 left`.
 | `shizen_pricing` | free | The plan table |
 
 1 credit = $0.001. Failed calls are never charged. New tools appear automatically, with no plugin update.
-Plans and top-ups: [shizen-pi.vercel.app/app/plans](https://shizen-pi.vercel.app/app/plans).
+Plans and top-ups: [shizen.co.in/app/plans](https://shizen.co.in/app/plans).
 
 The Claude Code plugin also includes a `read-safely` skill that tells your agent to read untrusted pages
 through `safe_fetch` and to treat flagged lines as data.
@@ -122,5 +122,5 @@ rather than pasting the key into a shared file.
 
 ## Support
 
-Status: [shizen-pi.vercel.app/status](https://shizen-pi.vercel.app/status).
+Status: [shizen.co.in/status](https://shizen.co.in/status).
 Problems or requests: [open an issue](https://github.com/jiana1312/shizen_labs/issues).
