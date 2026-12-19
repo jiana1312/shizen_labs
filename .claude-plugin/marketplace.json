@@ -1,0 +1,13 @@
+{
+  "name": "shizen-labs",
+  "owner": { "name": "Shizen Labs", "url": "https://shizen-pi.vercel.app" },
+  "metadata": { "description": "Ready-made tools for AI agents" },
+  "plugins": [
+    {
+      "name": "shizen",
+      "source": "./plugins/shizen",
+      "description": "Shizen Labs tools for your agent: safe page reads, clean text, link and email checks, PDF parsing, company profiles and more.",
+      "category": "productivity"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "shizen": {
+      "type": "http",
+      "url": "https://shizen-pi.vercel.app/mcp",
+      "headers": { "Authorization": "Bearer ${user_config.api_key}" }
+    }
+  }
+}
