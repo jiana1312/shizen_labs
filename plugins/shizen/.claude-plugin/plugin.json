@@ -1,9 +1,9 @@
 {
   "name": "shizen",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Shizen Labs: ready-made tools for AI agents. Read pages safely, clean and extract web content, check links and emails, parse documents and profile companies.",
-  "author": { "name": "Shizen Labs", "url": "https://shizen-pi.vercel.app" },
-  "homepage": "https://shizen-pi.vercel.app",
+  "author": { "name": "Shizen Labs", "url": "https://shizen.co.in" },
+  "homepage": "https://shizen.co.in",
   "repository": "https://github.com/jiana1312/shizen_labs",
   "license": "MIT",
   "keywords": ["mcp", "web", "scraping", "safe-fetch", "agents", "x402"],
@@ -11,7 +11,7 @@
     "api_key": {
       "type": "string",
       "title": "Shizen API key",
-      "description": "Your shz_... key from https://shizen-pi.vercel.app/app/account. Leave empty to try the free demo.",
+      "description": "Your shz_... key from https://shizen.co.in/app/account. Leave empty to try the free demo.",
       "sensitive": true
     }
   }

@@ -1,6 +1,6 @@
 {
   "name": "shizen-labs",
-  "owner": { "name": "Shizen Labs", "url": "https://shizen-pi.vercel.app" },
+  "owner": { "name": "Shizen Labs", "url": "https://shizen.co.in" },
   "metadata": { "description": "Ready-made tools for AI agents" },
   "plugins": [
     {
